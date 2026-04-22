@@ -9,12 +9,9 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This sequential circuit works as the Q LED will match the input D when the enable (E) pin is on. If enable is not on, the Q led stay at its current state regardless of what D is. Q bar will always be the compliment of Q. All inputs/outputs are active high.
 
 ## How to test
 
-Explain how to use your project
+Test by turning enable on and making sure Q matches D in on/off states. Then, when Q is both on/off, turn enable off and make sure that toggling D does not impact the state of Q. Also make sure that Q not is always the opposite of Q.
 
-## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
